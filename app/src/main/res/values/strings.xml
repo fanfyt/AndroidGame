@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">滑雪大冒险</string>
+    <string name="game_over">游戏结束</string>
+    <string name="restart">点击重新开始</string>
+    <string name="score">得分</string>
+    <string name="jump">跳跃</string>
+    <string name="crouch">下蹲</string>
+    <string name="front">前滚</string>
+    <string name="back">后滚</string>
+</resources>
